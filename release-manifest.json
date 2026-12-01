@@ -1,17 +1,17 @@
 {
-  "version": "local-20261110-r33-calm-visuals",
+  "version": "local-20261201-r34-antigravity",
   "files": [
     {
       "path": "index.html",
-      "sha256": "8602ce23eed762bc7386979773c0378f0851e73b8293f1715915267ba52fa11b"
+      "sha256": "866f765e52d2ae21b3dda61bf7ca1795863e2864ad39c759e8efa012655f8adc"
     },
     {
       "path": "style.css",
-      "sha256": "20ded7182c2425b573c088ae80fcc9ebd36cfb867ad5918b1a3f74601ca4e3ab"
+      "sha256": "5079978f7538aaaebea5f40271367e7e707bfdf4015f6762c82caaad636f6808"
     },
     {
       "path": "sim.js",
-      "sha256": "ccd942c90b28d1b297a440b677125de8dd8896b664152e1ccd8eae8c70a22d40"
+      "sha256": "f0d162b47af4f0874c70f167872245e086552998f92ba7d52cd718f079f41f60"
     },
     {
       "path": "solver.js",
@@ -31,15 +31,15 @@
     },
     {
       "path": "heat-model.js",
-      "sha256": "f01e31ff524a5af088b9dd1c491394c4b5ad9cf3917707a00a40eda0509786a8"
+      "sha256": "171b825bbdd41dd9372d9149ef53ecf02f005c5a38b45d6df35b98187be5baf0"
     },
     {
       "path": "heat-ui.js",
-      "sha256": "512896b458372e8cf14bfd3346b10075e4bf91d3a4da1b01b846ef1321584b67"
+      "sha256": "157f07a9084632c1359fc07f80417a8b59c4fca12b85773c8b1b1f24ef290244"
     },
     {
       "path": "heat.css",
-      "sha256": "54ea126abf5e3dab5aa8cb6fda5a5177e69bd3f1e06e0a13c9208d37dab3132b"
+      "sha256": "f67f1e5476c66bae97812a816a5f6477666fd96d579f5d914548d4c7b431bb98"
     }
   ]
 }
